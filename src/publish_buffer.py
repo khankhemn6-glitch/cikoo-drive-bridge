@@ -349,7 +349,7 @@ def build_youtube_title(caption: str, storyboard: dict[str, Any] | list[Any] | N
         candidate = re.sub(r"(?:\s+#\w+)+\s*$", "", first_sentence).strip() or first_line
 
     title = _clean_youtube_title(candidate, MAX_YOUTUBE_TITLE_LEN)
-    return title or "Fakta Sains @cikoostudiio"
+    return title or "Fakta Sains @cikoo.studio"
 
 
 def build_youtube_description(caption: str) -> str:

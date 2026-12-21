@@ -1,6 +1,6 @@
 # cikoo-drive-bridge
 
-Worker auto-render & auto-upload otomatis dari Google Drive (`CikooStudiio_Auto/outbox/`) ke TikTok, Instagram Reels, dan YouTube Shorts (`@cikoostudiio`) via Buffer API, dipicu oleh Google Apps Script lewat `workflow_dispatch`.
+Worker auto-render & auto-upload otomatis dari Google Drive (`CikooStudiio_Auto/outbox/`) ke TikTok, Instagram Reels, dan YouTube Shorts (`@cikoo.studio`) via Buffer API, dipicu oleh Google Apps Script lewat `workflow_dispatch`.
 
 ## Arsitektur
 - **Workflow:** `.github/workflows/drive_to_buffer.yml` (branch `main`, concurrency group `cikoo-drive-bridge`, `cancel-in-progress: false`)

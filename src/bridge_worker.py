@@ -136,7 +136,7 @@ def main() -> int:
             drive.download_file(file_map[fname]["id"], EPISODE_DIR / fname)
 
     caption_path = EPISODE_DIR / "caption.txt"
-    caption = caption_path.read_text(encoding="utf-8").strip() if caption_path.exists() else f"{ep_name} #sains #cikoostudiio"
+    caption = caption_path.read_text(encoding="utf-8").strip() if caption_path.exists() else f"{ep_name} #sains #cikoostudio"
 
     storyboard_path = EPISODE_DIR / "storyboard.json"
     storyboard: dict[str, Any] | list[Any] | None = None

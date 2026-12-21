@@ -348,7 +348,7 @@ def run_preflight_check(
 
 
 def _render_cta_frame(t: float, total_cta: float) -> Image.Image:
-    """Animated closing card @cikoostudiio appended at the end if audio < 60.5s."""
+    """Animated closing card @cikoo.studio appended at the end if audio < 60.5s."""
     prog = min(1.0, max(0.0, t / max(0.1, total_cta)))
     yy, xx = np.mgrid[0:HEIGHT, 0:WIDTH].astype(np.float32)
     cx, cy = WIDTH * 0.5, HEIGHT * 0.48
@@ -370,7 +370,7 @@ def _render_cta_frame(t: float, total_cta: float) -> Image.Image:
     sub_font = _find_font(28, bold=True)
     body_font = _find_font(24, bold=False)
 
-    draw.text((WIDTH // 2, int(HEIGHT * 0.43)), "@cikoostudiio", fill=HIGHLIGHT_COLOR, font=title_font, anchor="mm")
+    draw.text((WIDTH // 2, int(HEIGHT * 0.43)), "@cikoo.studio", fill=HIGHLIGHT_COLOR, font=title_font, anchor="mm")
     draw.text(
         (WIDTH // 2, int(HEIGHT * 0.50)),
         "EKSPEDISI SAINS BERIKUTNYA",
@@ -474,11 +474,11 @@ def _draw_overlays(
         alpha = int(125 * (1.0 - y / 130.0))
         draw.rectangle([0, y, WIDTH, y + 4], fill=(4, 8, 18, alpha))
 
-    # Single clean thin watermark top-right (hidden on CTA card so @cikoostudiio never doubles)
+    # Single clean thin watermark top-right (hidden on CTA card so @cikoo.studio never doubles)
     if not show_cta_badge:
         wm_font = fonts["wm"]
-        draw.text((WIDTH - 27, 37), "@cikoostudiio", fill=(0, 0, 0, 140), font=wm_font, anchor="rt")
-        draw.text((WIDTH - 28, 36), "@cikoostudiio", fill=(255, 255, 255, 190), font=wm_font, anchor="rt")
+        draw.text((WIDTH - 27, 37), "@cikoo.studio", fill=(0, 0, 0, 140), font=wm_font, anchor="rt")
+        draw.text((WIDTH - 28, 36), "@cikoo.studio", fill=(255, 255, 255, 190), font=wm_font, anchor="rt")
 
     # Dynamic scene headline (top-left, clear of watermark)
     if not show_cta_badge and headline:

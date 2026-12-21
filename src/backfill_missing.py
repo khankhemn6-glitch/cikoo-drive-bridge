@@ -200,7 +200,7 @@ def main() -> int:
         caption = (
             caption_path.read_text(encoding="utf-8").strip()
             if caption_path.exists()
-            else f"{ep_name} #sains #cikoostudiio"
+            else f"{ep_name} #sains #cikoostudio"
         )
         storyboard_path = EPISODE_DIR / "storyboard.json"
         storyboard: Any = None
