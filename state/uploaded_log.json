@@ -1598,5 +1598,37 @@
     "audio_status": "gemini-3.8-flash-tts:Fola",
     "duration_sec": 78.07,
     "timestamp_wib": "2026-12-30T07:19:05.258007+07:00"
+  },
+  {
+    "status": "published",
+    "asset_id": "6b3480c4b7bc0dfc31040f27",
+    "organizationId": "6b2918b70d5b535efca0d095",
+    "channel_count": 1,
+    "success_count": 1,
+    "failed_count": 0,
+    "channels": [
+      {
+        "service": "tiktok",
+        "channelId": "6b2918f001be4a856c9ad347",
+        "channelName": "cikoo.studio",
+        "status": "published",
+        "post_id": "6b3480c5929979eff7966c94"
+      }
+    ],
+    "results_by_service": {
+      "tiktok": {
+        "service": "tiktok",
+        "channelId": "6b2918f001be4a856c9ad347",
+        "channelName": "cikoo.studio",
+        "status": "published",
+        "post_id": "6b3480c5929979eff7966c94"
+      }
+    },
+    "timestamp_utc": "2026-12-30T03:55:59.854867+00:00",
+    "folder_name": "video_0067",
+    "mode": "B-3D",
+    "audio_status": "gemini-3.8-flash-tts:Fola",
+    "duration_sec": 73.12,
+    "timestamp_wib": "2026-12-30T10:55:59.854895+07:00"
   }
 ]
